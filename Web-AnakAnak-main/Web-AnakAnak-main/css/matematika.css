@@ -1,0 +1,207 @@
+/* ==========================================================================
+   Taman Pintar - Matematika Seru! Styles (matematika.html)
+   ========================================================================== */
+
+.title-math {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.math-stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(18px, 3vw, 30px);
+  padding-bottom: 24px;
+}
+
+.math-board-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 2.5vw, 28px);
+}
+
+/* ---------- Maskot Singa ---------- */
+.mascot-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.mascot-img {
+  width: clamp(110px, 15vw, 175px);
+  height: auto;
+  transition: transform 0.25s ease;
+}
+
+.mascot-img.celebrate {
+  animation: bounceGentle 0.45s ease 2;
+}
+
+.mascot-bubble {
+  background: var(--color-white);
+  border: var(--border-width) solid var(--border-dark);
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  font-weight: 700;
+  box-shadow: var(--shadow-solid-sm);
+  text-align: center;
+}
+
+/* ---------- Kartu Soal Putih Berbingkai Oranye ---------- */
+.question-card {
+  flex: 1;
+  max-width: 740px;
+  background: var(--color-white);
+  border: 7px solid var(--color-orange);
+  outline: var(--border-width) solid var(--border-dark);
+  border-radius: 34px;
+  padding: clamp(20px, 3.5vw, 36px);
+  box-shadow: 0 10px 0 var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.visual-equation {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: clamp(10px, 2vw, 22px);
+  width: 100%;
+}
+
+.apple-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  max-width: 240px;
+  background: #fff8eb;
+  border: 3px dashed #ffb74d;
+  border-radius: 22px;
+  padding: 10px 14px;
+}
+
+.apple-icon {
+  width: clamp(32px, 4.5vw, 46px);
+  height: clamp(32px, 4.5vw, 46px);
+  object-fit: contain;
+}
+
+.math-operator {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  font-weight: 700;
+  color: #ff6b2b;
+  line-height: 1;
+}
+
+.math-question-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(56px, 8vw, 76px);
+  height: clamp(56px, 8vw, 76px);
+  background: var(--color-yellow);
+  border: var(--border-width) solid var(--border-dark);
+  border-radius: 20px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 700;
+  box-shadow: var(--shadow-solid-sm);
+}
+
+.numeric-equation {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.5vw, 2.3rem);
+  font-weight: 700;
+  color: var(--border-dark);
+  background: #f1f5f9;
+  border: 3px solid var(--border-dark);
+  border-radius: 18px;
+  padding: 6px 24px;
+}
+
+/* ---------- 3 Tombol Pilihan Jawaban ---------- */
+.choices-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 3vw, 28px);
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.choice-btn {
+  min-width: clamp(100px, 18vw, 150px);
+  min-height: clamp(78px, 12vw, 106px);
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  border-radius: 26px;
+}
+
+.choice-btn.is-correct {
+  background: var(--color-green);
+  color: var(--border-dark);
+  transform: scale(1.06);
+}
+
+/* ---------- Konfeti Ringan ---------- */
+.confetti-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 50;
+  overflow: hidden;
+}
+
+.confetti-piece {
+  position: absolute;
+  top: -18px;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--border-dark);
+  border-radius: 4px;
+  animation: confettiDrop 1.2s ease-out forwards;
+}
+
+@keyframes confettiDrop {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(85vh) rotate(540deg);
+    opacity: 0;
+  }
+}
+
+/* ---------- Responsif Mobile ---------- */
+@media (max-width: 768px) {
+  .math-board-row {
+    flex-direction: column;
+  }
+
+  .mascot-side {
+    flex-direction: row;
+  }
+
+  .mascot-img {
+    width: 84px;
+  }
+
+  .question-card {
+    width: 100%;
+  }
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mewarnai Gambar - Taman Pintar</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/mewarnai.css">
+</head>
+<body>
+  <!-- Latar Belakang Taman Cerah -->
+  <div class="garden-backdrop" aria-hidden="true">
+    <div class="sun">
+      <div class="sun-face">
+        <span class="sun-eye left"></span>
+        <span class="sun-eye right"></span>
+        <span class="sun-smile"></span>
+      </div>
+    </div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="hills">
+      <div class="hill hill-back"></div>
+      <div class="hill hill-front"></div>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <!-- Header Konsisten -->
+    <header class="game-header">
+      <a href="index.html" class="btn-3d btn-yellow">🏠 Home</a>
+      <h1 class="game-title-badge title-color">🐘 Mewarnai Gambar</h1>
+      <div class="header-actions">
+        <button type="button" class="btn-3d btn-red" id="reset-btn">🗑️ Reset</button>
+        <button type="button" class="btn-3d btn-green" id="save-btn">💾 Simpan PNG</button>
+        <button type="button" class="btn-3d btn-yellow btn-icon" data-sound-toggle aria-label="Matikan Suara">🔊</button>
+      </div>
+    </header>
+
+    <!-- Area Utama Mewarnai -->
+    <main class="coloring-workspace">
+      <!-- Panel Kiri: Pilih Sketsa -->
+      <aside class="panel-card sketch-panel" aria-label="Pilih Sketsa">
+        <h2 class="panel-title">Pilih Gambar</h2>
+        <div class="sketch-list" id="sketch-list">
+          <!-- Ganti src di bawah dengan file gambar sketsa PNG/JPG asli jika sudah tersedia -->
+          <button type="button" class="sketch-thumb is-active" data-sketch="assets/images/sketsa-kucing.svg" aria-label="Sketsa Kucing">
+            <img src="assets/images/sketsa-kucing.svg" alt="Kucing">
+            <span>Kucing</span>
+          </button>
+          <button type="button" class="sketch-thumb" data-sketch="assets/images/sketsa-apel.svg" aria-label="Sketsa Apel">
+            <img src="assets/images/sketsa-apel.svg" alt="Apel">
+            <span>Apel</span>
+          </button>
+          <button type="button" class="sketch-thumb" data-sketch="assets/images/sketsa-mobil.svg" aria-label="Sketsa Mobil">
+            <img src="assets/images/sketsa-mobil.svg" alt="Mobil">
+            <span>Mobil</span>
+          </button>
+          <button type="button" class="sketch-thumb" data-sketch="assets/images/sketsa-dino.svg" aria-label="Sketsa Dino">
+            <img src="assets/images/sketsa-dino.svg" alt="Dino">
+            <span>Dino</span>
+          </button>
+        </div>
+      </aside>
+
+      <!-- Tengah: Kontainer Kanvas 2 Layer -->
+      <section class="canvas-stage" aria-label="Kanvas Mewarnai">
+        <div class="canvas-frame">
+          <!-- Layer Bawah: Kanvas untuk mencoret bebas -->
+          <canvas id="draw-canvas" width="800" height="800"></canvas>
+          <!-- Layer Atas: Sketsa garis hitam-putih (mix-blend-mode: multiply) -->
+          <!-- Ganti src di bawah dengan file gambar sketsa PNG/JPG asli -->
+          <img id="sketch-overlay" src="assets/images/sketsa-kucing.svg" alt="Garis Sketsa Mewarnai" class="sketch-overlay">
+        </div>
+      </section>
+
+      <!-- Panel Kanan: Alat Gambar (Kuas, Penghapus, Ukuran) -->
+      <aside class="panel-card tools-panel" aria-label="Alat Gambar">
+        <h2 class="panel-title">Alat</h2>
+        <div class="tool-buttons">
+          <button type="button" class="btn-3d btn-blue tool-btn is-active" id="brush-btn">🖌️ Kuas</button>
+          <button type="button" class="btn-3d tool-btn" id="eraser-btn">🧽 Hapus</button>
+        </div>
+
+        <h3 class="panel-subtitle">Ukuran Kuas</h3>
+        <div class="size-buttons" id="size-buttons">
+          <button type="button" class="size-btn" data-size="10" aria-label="Ukuran Kecil" title="Kecil">
+            <span class="size-dot dot-sm"></span>
+            <span>Kecil</span>
+          </button>
+          <button type="button" class="size-btn is-active" data-size="22" aria-label="Ukuran Sedang" title="Sedang">
+            <span class="size-dot dot-md"></span>
+            <span>Sedang</span>
+          </button>
+          <button type="button" class="size-btn" data-size="38" aria-label="Ukuran Besar" title="Besar">
+            <span class="size-dot dot-lg"></span>
+            <span>Besar</span>
+          </button>
+        </div>
+
+        <!-- Maskot Gajah Kecil -->
+        <div class="elephant-badge">
+          <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Gajah -->
+          <img src="assets/images/gajah.svg" alt="Maskot Gajah" class="elephant-mini">
+        </div>
+      </aside>
+    </main>
+
+    <!-- Panel Bawah: Palet 8 Warna Cerah -->
+    <footer class="panel-card palette-bar" aria-label="Palet Warna">
+      <div class="palette-swatches" id="palette-swatches">
+        <button type="button" class="swatch is-active" data-color="#FF3B30" style="background:#FF3B30" aria-label="Merah"></button>
+        <button type="button" class="swatch" data-color="#FF9500" style="background:#FF9500" aria-label="Oranye"></button>
+        <button type="button" class="swatch" data-color="#FFCC00" style="background:#FFCC00" aria-label="Kuning"></button>
+        <button type="button" class="swatch" data-color="#34C759" style="background:#34C759" aria-label="Hijau"></button>
+        <button type="button" class="swatch" data-color="#007AFF" style="background:#007AFF" aria-label="Biru"></button>
+        <button type="button" class="swatch" data-color="#AF52DE" style="background:#AF52DE" aria-label="Ungu"></button>
+        <button type="button" class="swatch" data-color="#FF2D55" style="background:#FF2D55" aria-label="Pink"></button>
+        <button type="button" class="swatch" data-color="#8B5A2B" style="background:#8B5A2B" aria-label="Cokelat"></button>
+      </div>
+    </footer>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/mewarnai.js"></script>
+</body>
+</html>

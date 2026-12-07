@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taman Pintar - Belajar Sambil Bermain</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+  <!-- Latar Belakang Taman Cerah -->
+  <div class="garden-backdrop" aria-hidden="true">
+    <div class="sun">
+      <div class="sun-face">
+        <span class="sun-eye left"></span>
+        <span class="sun-eye right"></span>
+        <span class="sun-smile"></span>
+      </div>
+    </div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="hills">
+      <div class="hill hill-back"></div>
+      <div class="hill hill-front"></div>
+    </div>
+  </div>
+
+  <div class="page-shell home-shell">
+    <!-- Bar Atas: Tombol Suara di Pojok Kanan Atas -->
+    <header class="home-topbar">
+      <button type="button" class="btn-3d btn-yellow btn-icon" data-sound-toggle aria-label="Matikan Suara">🔊</button>
+    </header>
+
+    <!-- Logo Judul Warna-Warni -->
+    <section class="hero-banner" aria-label="Judul Taman Pintar">
+      <div class="logo-card">
+        <h1 class="logo-title" aria-label="Taman Pintar">
+          <span class="letter-red">T</span><span class="letter-orange">A</span><span class="letter-yellow">M</span><span class="letter-green">A</span><span class="letter-blue">N</span>
+          <span class="logo-space"> </span>
+          <span class="letter-purple">P</span><span class="letter-red">I</span><span class="letter-orange">N</span><span class="letter-green">T</span><span class="letter-blue">A</span><span class="letter-purple">R</span>
+        </h1>
+        <p class="logo-subtitle">Ayo Belajar &amp; Bermain Bersama!</p>
+      </div>
+    </section>
+
+    <!-- 3 Kartu Menu Game -->
+    <main class="menu-grid" aria-label="Pilihan Permainan">
+      <!-- Kartu 1: Matematika Seru -->
+      <a href="matematika.html" class="menu-card card-math">
+        <div class="card-mascot-wrap">
+          <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Singa -->
+          <img src="assets/images/singa.svg" alt="Maskot Singa" class="card-mascot">
+        </div>
+        <h2 class="card-title">Matematika Seru!</h2>
+        <p class="card-desc">Hitung buah &amp; kumpulkan bintang</p>
+        <span class="btn-3d btn-yellow card-cta">Mainkan!</span>
+      </a>
+
+      <!-- Kartu 2: Belajar Abjad A-Z -->
+      <a href="abjad.html" class="menu-card card-abjad">
+        <div class="card-mascot-wrap">
+          <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Kelinci -->
+          <img src="assets/images/kelinci.svg" alt="Maskot Kelinci" class="card-mascot">
+        </div>
+        <h2 class="card-title">Belajar Abjad A–Z</h2>
+        <p class="card-desc">Kenali huruf &amp; dengar suaranya</p>
+        <span class="btn-3d btn-yellow card-cta">Mainkan!</span>
+      </a>
+
+      <!-- Kartu 3: Mewarnai Gambar -->
+      <a href="mewarnai.html" class="menu-card card-color">
+        <div class="card-mascot-wrap">
+          <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Gajah -->
+          <img src="assets/images/gajah.svg" alt="Maskot Gajah" class="card-mascot">
+        </div>
+        <h2 class="card-title">Mewarnai Gambar</h2>
+        <p class="card-desc">Warnai gambar lucu sesukamu</p>
+        <span class="btn-3d btn-yellow card-cta">Mainkan!</span>
+      </a>
+    </main>
+
+    <!-- Maskot Dino Hijau Melambai di Rumput Bawah -->
+    <footer class="dino-footer">
+      <div class="dino-speech">Halo teman! Pilih permainanmu!</div>
+      <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Dino -->
+      <img src="assets/images/dino.svg" alt="Maskot Dino Hijau Melambai" class="dino-mascot">
+    </footer>
+  </div>
+
+  <script src="js/audio.js"></script>
+</body>
+</html>

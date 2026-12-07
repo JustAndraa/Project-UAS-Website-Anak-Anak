@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Y - Yo-yo">
+  <rect x="8" y="8" width="184" height="184" rx="28" fill="#FCE7F3" stroke="#222" stroke-width="5"/>
+  <path d="M100 44 Q112 60 100 76" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round"/><circle cx="100" cy="104" r="32" fill="#F43F5E" stroke="#222" stroke-width="4"/><circle cx="100" cy="104" r="14" fill="#FACC15" stroke="#222" stroke-width="3.5"/>
+  <rect x="24" y="152" width="152" height="32" rx="14" fill="#FFF" stroke="#222" stroke-width="3.5"/>
+  <text x="100" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222">YO-YO (Yoyo)</text>
+</svg>

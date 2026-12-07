@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar Abjad A-Z - Taman Pintar</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/abjad.css">
+</head>
+<body>
+  <!-- Latar Belakang Taman Cerah -->
+  <div class="garden-backdrop" aria-hidden="true">
+    <div class="sun">
+      <div class="sun-face">
+        <span class="sun-eye left"></span>
+        <span class="sun-eye right"></span>
+        <span class="sun-smile"></span>
+      </div>
+    </div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="hills">
+      <div class="hill hill-back"></div>
+      <div class="hill hill-front"></div>
+    </div>
+  </div>
+
+  <div class="page-shell">
+    <!-- Header Konsisten -->
+    <header class="game-header">
+      <a href="index.html" class="btn-3d btn-yellow">🏠 Home</a>
+      <h1 class="game-title-badge title-abjad">🐰 Belajar Abjad A–Z</h1>
+      <div class="header-actions">
+        <button type="button" class="btn-3d btn-yellow btn-icon" data-sound-toggle aria-label="Matikan Suara">🔊</button>
+      </div>
+    </header>
+
+    <!-- Area Flashcard & Maskot Kelinci -->
+    <main class="abjad-stage">
+      <!-- Pilihan Mode -->
+      <div class="mode-switch" role="group" aria-label="Pilih mode belajar">
+        <button type="button" class="btn-3d btn-yellow mode-btn" id="mode-learn" aria-pressed="true">📖 Belajar</button>
+        <button type="button" class="btn-3d btn-blue mode-btn" id="mode-quiz" aria-pressed="false">✏️ Tebak Kata</button>
+      </div>
+
+      <div class="abjad-main-row">
+        <!-- Maskot Kelinci di Samping -->
+        <aside class="rabbit-side">
+          <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Kelinci -->
+          <img src="assets/images/kelinci.svg" alt="Maskot Kelinci" class="rabbit-img">
+          <div class="rabbit-bubble" id="rabbit-bubble">Klik speaker untuk mendengar!</div>
+        </aside>
+
+        <!-- Kartu Flashcard Putih Berbingkai Biru -->
+        <section class="flashcard" id="flashcard" aria-live="polite">
+          <div class="flashcard-top">
+            <span class="big-letter" id="big-letter">A</span>
+            <button type="button" class="btn-3d btn-yellow speaker-btn" id="speaker-btn" aria-label="Dengarkan Pelafalan Bahasa Inggris">
+              🔊 Dengarkan
+            </button>
+          </div>
+
+          <div class="flashcard-body">
+            <!-- Ganti src di js/abjad.js jika sudah menggunakan file gambar PNG/JPG asli -->
+            <img src="assets/images/abjad/a-apple.svg" alt="Apple" class="object-img" id="object-img">
+            <div class="word-info">
+              <p class="word-en" id="word-en">A is for Apple</p>
+              <p class="word-id" id="word-id">(Apel)</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Kartu Tebak Kata: isi huruf yang kosong sesuai suara -->
+        <section class="flashcard quiz-card" id="quiz-card" hidden>
+          <div class="flashcard-top">
+            <span class="big-letter" id="quiz-letter">A</span>
+            <button type="button" class="btn-3d btn-yellow speaker-btn" id="quiz-speaker-btn" aria-label="Dengarkan kata">
+              🔊 Dengarkan Kata
+            </button>
+          </div>
+
+          <div class="quiz-body">
+            <img src="assets/images/abjad/a-apple.svg" alt="Gambar petunjuk" class="object-img" id="quiz-img">
+            <div class="quiz-slots" id="quiz-slots" role="group" aria-label="Kotak huruf kata yang ditebak"></div>
+          </div>
+
+          <p class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite"></p>
+
+          <div class="quiz-keyboard" id="quiz-keyboard" aria-label="Keyboard huruf"></div>
+
+          <div class="quiz-actions">
+            <button type="button" class="btn-3d btn-blue" id="hint-btn">💡 Bantuan</button>
+            <button type="button" class="btn-3d btn-yellow" id="quiz-next-btn" hidden>Lanjut ▶</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Bar Navigasi Huruf A-Z di Bawah -->
+      <nav class="abjad-nav" aria-label="Navigasi Huruf A sampai Z">
+        <button type="button" class="btn-3d btn-blue arrow-btn" id="prev-btn" aria-label="Huruf Sebelumnya">◀</button>
+        <div class="letters-strip" id="letters-strip">
+          <!-- 26 tombol huruf diisi oleh js/abjad.js -->
+        </div>
+        <button type="button" class="btn-3d btn-blue arrow-btn" id="next-btn" aria-label="Huruf Berikutnya">▶</button>
+      </nav>
+    </main>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/abjad.js"></script>
+</body>
+</html>

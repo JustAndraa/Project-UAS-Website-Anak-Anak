@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Maskot Dino Hijau">
+  <!-- Duri Punggung -->
+  <polygon points="56,52 72,35 78,58" fill="#FFD166" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="38,80 50,62 62,84" fill="#FFD166" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+  <polygon points="32,115 44,98 54,120" fill="#FFD166" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+  <!-- Ekor & Badan -->
+  <path d="M40 142 Q20 132 28 115 Q45 125 60 120 Q62 72 95 62 Q132 54 142 84 Q146 106 126 114 L126 154 L56 154 Z" fill="#52D681" stroke="#222" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Perut -->
+  <ellipse cx="95" cy="134" rx="22" ry="18" fill="#C7F9CC"/>
+  <!-- Tangan Melambai -->
+  <path d="M126 112 Q154 96 156 80" fill="none" stroke="#222" stroke-width="11" stroke-linecap="round"/>
+  <path d="M126 112 Q154 96 156 80" fill="none" stroke="#52D681" stroke-width="5" stroke-linecap="round"/>
+  <!-- Mata & Senyum -->
+  <circle cx="110" cy="82" r="6" fill="#222"/>
+  <circle cx="112" cy="80" r="2" fill="#FFF"/>
+  <path d="M108 98 Q122 106 132 96" fill="none" stroke="#222" stroke-width="4" stroke-linecap="round"/>
+  <!-- Label Dummy -->
+  <rect x="52" y="168" width="96" height="24" rx="12" fill="#FFF" stroke="#222" stroke-width="3"/>
+  <text x="100" y="185" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#222">DINO</text>
+</svg>

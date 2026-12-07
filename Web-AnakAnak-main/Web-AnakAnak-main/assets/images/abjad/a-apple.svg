@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="A - Apple">
+  <rect x="8" y="8" width="184" height="184" rx="28" fill="#FFE4E6" stroke="#222" stroke-width="5"/>
+  <circle cx="100" cy="95" r="36" fill="#FF4D4D" stroke="#222" stroke-width="4"/><path d="M100 59 Q104 42 114 38" fill="none" stroke="#6B4226" stroke-width="5" stroke-linecap="round"/><ellipse cx="116" cy="50" rx="12" ry="6" transform="rotate(-20 116 50)" fill="#4ADE80" stroke="#222" stroke-width="3"/>
+  <rect x="24" y="152" width="152" height="32" rx="14" fill="#FFF" stroke="#222" stroke-width="3.5"/>
+  <text x="100" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222">APPLE (Apel)</text>
+</svg>

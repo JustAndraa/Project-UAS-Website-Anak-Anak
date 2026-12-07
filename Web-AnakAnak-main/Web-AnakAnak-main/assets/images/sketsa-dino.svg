@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sketsa Dino">
+  <!-- Duri Punggung -->
+  <polygon points="135,105 162,72 175,112" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <polygon points="96,158 120,126 142,168" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <polygon points="75,222 100,192 118,236" fill="none" stroke="#111" stroke-width="7" stroke-linejoin="round"/>
+  <!-- Badan & Kepala Dino -->
+  <path d="M78 295 C45 275, 42 238, 66 226 C88 242, 112 246, 125 225 C128 145, 168 95, 225 95 C285 95, 315 132, 310 175 C305 205, 275 215, 245 215 L245 295 L285 295 Q305 295 305 315 L252 315 L252 342 L208 342 L208 310 L165 310 L165 342 L118 342 L118 295 Z" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Perut -->
+  <path d="M168 235 C195 235, 212 265, 205 302" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <!-- Mata & Senyum -->
+  <circle cx="248" cy="142" r="9" fill="#111"/>
+  <path d="M242 175 Q272 190 296 172" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+</svg>

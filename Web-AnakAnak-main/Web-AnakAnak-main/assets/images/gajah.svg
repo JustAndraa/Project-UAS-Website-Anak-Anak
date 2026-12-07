@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Maskot Gajah">
+  <!-- Telinga Besar -->
+  <ellipse cx="45" cy="95" rx="34" ry="44" fill="#90CAF9" stroke="#222" stroke-width="5"/>
+  <ellipse cx="45" cy="95" rx="20" ry="28" fill="#FFB5C5"/>
+  <ellipse cx="155" cy="95" rx="34" ry="44" fill="#90CAF9" stroke="#222" stroke-width="5"/>
+  <ellipse cx="155" cy="95" rx="20" ry="28" fill="#FFB5C5"/>
+  <!-- Kepala -->
+  <circle cx="100" cy="95" r="46" fill="#90CAF9" stroke="#222" stroke-width="5"/>
+  <!-- Mata -->
+  <circle cx="82" cy="86" r="6.5" fill="#222"/>
+  <circle cx="118" cy="86" r="6.5" fill="#222"/>
+  <circle cx="84" cy="83" r="2.5" fill="#FFF"/>
+  <circle cx="120" cy="83" r="2.5" fill="#FFF"/>
+  <!-- Pipi -->
+  <ellipse cx="68" cy="102" rx="7" ry="4.5" fill="#FFB5C5"/>
+  <ellipse cx="132" cy="102" rx="7" ry="4.5" fill="#FFB5C5"/>
+  <!-- Belalai -->
+  <path d="M90 100 Q90 140 112 142 Q126 142 124 128 Q122 120 114 124 Q108 128 106 100 Z" fill="#90CAF9" stroke="#222" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Label Dummy -->
+  <rect x="52" y="168" width="96" height="24" rx="12" fill="#DCFCE7" stroke="#222" stroke-width="3"/>
+  <text x="100" y="185" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#222">GAJAH</text>
+</svg>

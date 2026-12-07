@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sketsa Kucing">
+  <!-- Telinga -->
+  <polygon points="110,120 125,50 175,95" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <polygon points="290,120 275,50 225,95" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Kepala -->
+  <circle cx="200" cy="155" r="78" fill="none" stroke="#111" stroke-width="8"/>
+  <!-- Mata & Hidung -->
+  <circle cx="172" cy="145" r="9" fill="#111"/>
+  <circle cx="228" cy="145" r="9" fill="#111"/>
+  <polygon points="192,165 208,165 200,176" fill="none" stroke="#111" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M180 185 Q190 198 200 182 Q210 198 220 185" fill="none" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <!-- Kumis -->
+  <line x1="95" y1="155" x2="145" y2="162" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <line x1="92" y1="178" x2="145" y2="176" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <line x1="255" y1="162" x2="305" y2="155" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <line x1="255" y1="176" x2="308" y2="178" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+  <!-- Badan -->
+  <path d="M142 218 C115 260, 120 335, 145 350 L255 350 C280 335, 285 260, 258 218" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Kaki depan -->
+  <ellipse cx="165" cy="345" rx="22" ry="14" fill="none" stroke="#111" stroke-width="7"/>
+  <ellipse cx="235" cy="345" rx="22" ry="14" fill="none" stroke="#111" stroke-width="7"/>
+  <!-- Ekor -->
+  <path d="M270 320 C335 315, 350 250, 315 235 C295 228, 290 250, 308 260" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+</svg>

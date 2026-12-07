@@ -1,0 +1,394 @@
+/* ==========================================================================
+   Taman Pintar - Belajar Abjad A-Z Styles (abjad.html)
+   ========================================================================== */
+
+.title-abjad {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.abjad-stage {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(16px, 2.5vw, 26px);
+  padding-bottom: 12px;
+}
+
+.abjad-main-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 3vw, 32px);
+  flex: 1;
+}
+
+/* ---------- Maskot Kelinci ---------- */
+.rabbit-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.rabbit-img {
+  width: clamp(105px, 14vw, 165px);
+  height: auto;
+  animation: bounceGentle 3.4s ease-in-out infinite;
+}
+
+.rabbit-bubble {
+  background: var(--color-white);
+  border: var(--border-width) solid var(--border-dark);
+  border-radius: 20px;
+  padding: 8px 14px;
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 1.6vw, 1.1rem);
+  font-weight: 700;
+  text-align: center;
+  max-width: 190px;
+  box-shadow: var(--shadow-solid-sm);
+}
+
+/* ---------- Kartu Flashcard Putih Berbingkai Biru ---------- */
+.flashcard {
+  flex: 1;
+  max-width: 680px;
+  background: var(--color-white);
+  border: 7px solid var(--color-blue);
+  outline: var(--border-width) solid var(--border-dark);
+  border-radius: 34px;
+  padding: clamp(18px, 3vw, 32px);
+  box-shadow: 0 10px 0 var(--border-dark);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.flashcard-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.big-letter {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: clamp(72px, 11vw, 104px);
+  height: clamp(72px, 11vw, 104px);
+  background: #e0f2fe;
+  border: var(--border-width) solid var(--border-dark);
+  border-radius: 24px;
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 6vw, 4.4rem);
+  font-weight: 700;
+  color: #1d4ed8;
+  box-shadow: var(--shadow-solid-sm);
+}
+
+.speaker-btn {
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  padding: 12px 22px;
+  border-radius: 22px;
+}
+
+.speaker-btn.is-speaking {
+  background: #ffe066;
+  transform: scale(1.05);
+}
+
+.flashcard-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 3vw, 28px);
+  flex-wrap: wrap;
+}
+
+.object-img {
+  width: clamp(145px, 22vw, 200px);
+  height: clamp(145px, 22vw, 200px);
+  object-fit: contain;
+}
+
+.word-info {
+  text-align: center;
+}
+
+.word-en {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.6vw, 2.5rem);
+  font-weight: 700;
+  color: var(--border-dark);
+  line-height: 1.2;
+}
+
+.word-id {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+  font-weight: 700;
+  color: #64748b;
+}
+
+/* ---------- Bar Navigasi A-Z di Bawah ---------- */
+.abjad-nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  border: var(--border-width) solid var(--border-dark);
+  border-radius: 28px;
+  padding: 10px 12px;
+  box-shadow: var(--shadow-solid);
+}
+
+.arrow-btn {
+  min-width: 50px;
+  min-height: 50px;
+  padding: 8px;
+  flex-shrink: 0;
+}
+
+.letters-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  flex: 1;
+}
+
+.letter-chip {
+  min-width: 40px;
+  height: 42px;
+  padding: 0 8px;
+  border: 3px solid var(--border-dark);
+  border-radius: 12px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--border-dark);
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--border-dark);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.letter-chip:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--border-dark);
+}
+
+.letter-chip.is-active {
+  transform: translateY(-3px) scale(1.1);
+  outline: 3px solid #ffffff;
+  box-shadow: 0 6px 0 var(--border-dark);
+}
+
+/* ---------- Responsif Mobile ---------- */
+@media (max-width: 768px) {
+  .abjad-main-row {
+    flex-direction: column;
+  }
+
+  .rabbit-side {
+    flex-direction: row;
+  }
+
+  .rabbit-img {
+    width: 82px;
+  }
+
+  .flashcard {
+    width: 100%;
+  }
+
+  .letter-chip {
+    min-width: 36px;
+    height: 38px;
+    font-size: 1rem;
+  }
+}
+
+/* ==========================================================================
+   MODE "TEBAK KATA" (isi huruf kosong)
+   ========================================================================== */
+
+/* Atribut hidden harus menang atas display:flex milik .flashcard */
+.flashcard[hidden],
+.quiz-actions [hidden] {
+  display: none !important;
+}
+
+/* ---------- Pilihan Mode ---------- */
+.mode-switch {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.mode-btn {
+  font-size: clamp(0.95rem, 1.8vw, 1.15rem);
+  padding: 10px 20px;
+}
+
+/* ---------- Kartu Tebak Kata ---------- */
+.quiz-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(16px, 3vw, 28px);
+  flex-wrap: wrap;
+}
+
+.quiz-slots {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.slot {
+  width: clamp(38px, 7vw, 60px);
+  height: clamp(46px, 8.5vw, 70px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-white);
+  border: 4px dashed #94a3b8;
+  border-radius: 14px;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  font-weight: 700;
+  color: var(--border-dark);
+}
+
+.slot.is-given {
+  background: #e0f2fe;
+  border-style: solid;
+  border-color: var(--border-dark);
+  color: #1d4ed8;
+}
+
+.slot.is-filled {
+  background: #dcfce7;
+  border-style: solid;
+  border-color: var(--border-dark);
+  color: #15803d;
+}
+
+.slot.is-current {
+  background: #fff7cc;
+  border-color: var(--border-dark);
+  animation: slotBlink 1.1s ease-in-out infinite;
+}
+
+.slot.is-new {
+  animation: slotPop 0.35s ease-out;
+}
+
+.slot.is-wrong {
+  background: #fee2e2;
+  border-color: #dc2626;
+  animation: slotShake 0.4s ease-in-out;
+}
+
+.slot-gap {
+  width: clamp(14px, 3vw, 26px);
+}
+
+.slot-symbol {
+  width: clamp(24px, 4vw, 36px);
+  border: none;
+  background: transparent;
+}
+
+.quiz-card.is-done .slot {
+  animation: slotPop 0.5s ease-out;
+}
+
+@keyframes slotBlink {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(250, 204, 21, 0); }
+  50% { box-shadow: 0 0 0 6px rgba(250, 204, 21, 0.7); }
+}
+
+@keyframes slotPop {
+  0% { transform: scale(0.7); }
+  70% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+@keyframes slotShake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-7px); }
+  75% { transform: translateX(7px); }
+}
+
+.quiz-feedback {
+  min-height: 1.6em;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.2vw, 1.3rem);
+  font-weight: 700;
+  color: #475569;
+}
+
+.quiz-feedback.is-good { color: #15803d; }
+.quiz-feedback.is-bad { color: #dc2626; }
+
+/* ---------- Keyboard di Layar (untuk tablet / HP) ---------- */
+.quiz-keyboard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.key-btn {
+  min-width: 38px;
+  height: 40px;
+  padding: 0 6px;
+  background: var(--color-white);
+  border: 3px solid var(--border-dark);
+  border-radius: 10px;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--border-dark);
+  cursor: pointer;
+  box-shadow: 0 3px 0 var(--border-dark);
+}
+
+.key-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 var(--border-dark);
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .key-btn {
+    min-width: 34px;
+    height: 38px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slot,
+  .slot.is-current,
+  .slot.is-new,
+  .slot.is-wrong,
+  .quiz-card.is-done .slot {
+    animation: none;
+  }
+}

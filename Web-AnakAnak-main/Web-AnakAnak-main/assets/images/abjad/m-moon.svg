@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="M - Moon">
+  <rect x="8" y="8" width="184" height="184" rx="28" fill="#E0E7FF" stroke="#222" stroke-width="5"/>
+  <path d="M116 52 A38 38 0 1 0 116 132 A28 28 0 1 1 116 52 Z" fill="#FACC15" stroke="#222" stroke-width="4" stroke-linejoin="round"/><circle cx="125" cy="70" r="4" fill="#FFF" stroke="#222" stroke-width="2"/><circle cx="136" cy="100" r="3" fill="#FFF" stroke="#222" stroke-width="2"/>
+  <rect x="24" y="152" width="152" height="32" rx="14" fill="#FFF" stroke="#222" stroke-width="3.5"/>
+  <text x="100" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222">MOON (Bulan)</text>
+</svg>

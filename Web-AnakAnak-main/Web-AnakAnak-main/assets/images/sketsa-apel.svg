@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Sketsa Apel">
+  <!-- Tangkai -->
+  <path d="M200 108 Q205 62 232 45" fill="none" stroke="#111" stroke-width="10" stroke-linecap="round"/>
+  <!-- Daun -->
+  <path d="M208 88 C235 45, 295 55, 285 95 C275 120, 225 112, 208 88 Z" fill="none" stroke="#111" stroke-width="8" stroke-linejoin="round"/>
+  <line x1="215" y1="88" x2="265" y2="78" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+  <!-- Buah Apel -->
+  <path d="M200 122 C145 85, 68 125, 76 225 C84 315, 145 358, 188 345 C196 342, 204 342, 212 345 C255 358, 316 315, 324 225 C332 125, 255 85, 200 122 Z" fill="none" stroke="#111" stroke-width="9" stroke-linejoin="round"/>
+  <!-- Wajah Lucu -->
+  <circle cx="162" cy="215" r="9" fill="#111"/>
+  <circle cx="238" cy="215" r="9" fill="#111"/>
+  <path d="M178 245 Q200 268 222 245" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+</svg>

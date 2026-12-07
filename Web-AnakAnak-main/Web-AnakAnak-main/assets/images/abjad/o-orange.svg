@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="O - Orange">
+  <rect x="8" y="8" width="184" height="184" rx="28" fill="#FFEDD5" stroke="#222" stroke-width="5"/>
+  <circle cx="100" cy="98" r="36" fill="#FB923C" stroke="#222" stroke-width="4"/><ellipse cx="110" cy="56" rx="12" ry="6" transform="rotate(-25 110 56)" fill="#4ADE80" stroke="#222" stroke-width="3"/><circle cx="88" cy="88" r="3" fill="#FDBA74"/><circle cx="112" cy="108" r="3" fill="#FDBA74"/>
+  <rect x="24" y="152" width="152" height="32" rx="14" fill="#FFF" stroke="#222" stroke-width="3.5"/>
+  <text x="100" y="173" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#222">ORANGE (Jeruk)</text>
+</svg>

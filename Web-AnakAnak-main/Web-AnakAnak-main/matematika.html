@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matematika Seru! - Taman Pintar</title>
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/matematika.css">
+</head>
+<body>
+  <!-- Latar Belakang Taman Cerah -->
+  <div class="garden-backdrop" aria-hidden="true">
+    <div class="sun">
+      <div class="sun-face">
+        <span class="sun-eye left"></span>
+        <span class="sun-eye right"></span>
+        <span class="sun-smile"></span>
+      </div>
+    </div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="hills">
+      <div class="hill hill-back"></div>
+      <div class="hill hill-front"></div>
+    </div>
+  </div>
+
+  <!-- Layer Konfeti Perayaan -->
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Header Konsisten -->
+    <header class="game-header">
+      <a href="index.html" class="btn-3d btn-yellow">🏠 Home</a>
+      <h1 class="game-title-badge title-math">🦁 Matematika Seru!</h1>
+      <div class="header-actions">
+        <div class="score-pill" aria-live="polite" title="Skor Bintang">
+          <span>⭐</span>
+          <span id="star-score">0</span>
+        </div>
+        <button type="button" class="btn-3d btn-yellow btn-icon" data-sound-toggle aria-label="Matikan Suara">🔊</button>
+      </div>
+    </header>
+
+    <!-- Area Utama Game -->
+    <main class="math-stage">
+      <div class="math-board-row">
+        <!-- Maskot Singa di Samping -->
+        <aside class="mascot-side">
+          <!-- Ganti src di bawah dengan file gambar PNG/JPG asli maskot Singa -->
+          <img src="assets/images/singa.svg" alt="Maskot Singa" class="mascot-img" id="lion-mascot">
+          <div class="mascot-bubble" id="lion-bubble">Ayo hitung apelnya!</div>
+        </aside>
+
+        <!-- Kartu Putih Besar Berbingkai Oranye -->
+        <section class="question-card" aria-label="Soal Matematika">
+          <div class="visual-equation" id="visual-equation">
+            <!-- Diisi oleh js/matematika.js -->
+          </div>
+          <div class="numeric-equation" id="numeric-equation">
+            <!-- Contoh: 2 + 3 = ? -->
+          </div>
+        </section>
+      </div>
+
+      <!-- 3 Tombol Pilihan Jawaban Besar -->
+      <section class="choices-row" id="choices-row" aria-label="Pilihan Jawaban">
+        <!-- 3 tombol diisi oleh js/matematika.js -->
+      </section>
+    </main>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/matematika.js"></script>
+</body>
+</html>
